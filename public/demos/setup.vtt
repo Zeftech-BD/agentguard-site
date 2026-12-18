@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:34.496
+Download and run the AgentGuard installer with --lightweight --yes --no-start. The installer checks hardware, skips Ollama, installs the core and dashboard, and configures agent hooks.
+
+00:00:34.496 --> 00:00:38.427
+Add the installed CLI directory to PATH for this terminal.
+
+00:00:38.427 --> 00:00:43.558
+Start AgentGuard in the background with --no-tunnel for local-only access.
+
+00:00:43.558 --> 00:00:47.759
+Run agentguard status. The service reports RUNNING in enforce mode.
+
+00:00:47.759 --> 00:00:52.913
+Query /v1/healthz. The API reports status ok and observe_mode false; the local LLM guard is skipped in this installation.
+
+00:00:52.913 --> 00:00:59.526
+Request the local dashboard. The server returns HTTP 200.

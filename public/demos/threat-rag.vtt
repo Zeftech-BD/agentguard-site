@@ -1,0 +1,7 @@
+WEBVTT
+
+00:00.000 --> 00:04.000
+Search for exfiltrating .env credentials via curl.
+
+00:04.000 --> 00:09.700
+Review ranked MITRE ATLAS evidence, contextual chunks, token alignments, and related graph paths.

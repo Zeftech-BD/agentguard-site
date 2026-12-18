@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00.000 --> 00:02.000
+Browse the configured MCP servers.
+
+00:02.000 --> 00:05.000
+Choose inspect_prompt_or_tool and submit an instruction-override example.
+
+00:05.000 --> 00:08.400
+AgentGuard returns a structured response containing the block verdict.

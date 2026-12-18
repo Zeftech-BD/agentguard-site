@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:14.536
+Start AgentGuard with --daemon --tunnel, then run agentguard status. The terminal prints a public Cloudflare Quick Tunnel URL and this service launch’s access code.
+
+00:00:14.536 --> 00:00:22.484
+Open the real public HTTPS URL in a fresh browser. AgentGuard redirects to its login page. Enter the generated access code and choose Unlock Dashboard.
+
+00:00:22.484 --> 00:00:33.275
+The remote Live Monitor opens. A sample prompt is checked by the local AgentGuard firewall. Its real block verdict appears over the public WebSocket connection; open the event details.

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00.000 --> 00:03.500
+The live monitor receives an instruction override. AgentGuard returns a block verdict.
+
+00:03.500 --> 00:06.500
+A sample AWS credential receives a sanitize verdict.
+
+00:06.500 --> 00:09.900
+The operator opens the blocked event to inspect its decision and raw JSON.
